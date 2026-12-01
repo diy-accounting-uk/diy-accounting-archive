@@ -90,7 +90,7 @@
     "md-to-pdf": "^5.2.5",
     "npm-check-updates": "^23.1.0",
     "pa11y": "^10.0.0",
-    "pa11y-ci": "^4.1.1",
+    "pa11y-ci": "^5.0.0",
     "prettier": "^3.9.6",
     "retire": "^6.1.2",
     "smol-toml": "^1.8.0",
